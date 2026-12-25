@@ -1,0 +1,833 @@
+
+/* =========================
+   1. BASIC SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+.section-title {
+    text-align: center;
+    color: #6246c7;
+    margin: 35px 0 25px;
+}
+
+/* =========================
+   2. HEADER & NAVIGATION
+========================= */
+
+header {
+    background: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #6246c7;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #6246c7;
+}
+
+/* =========================
+ 
+/* ===== HERO SECTION ===== */
+
+.hero {
+    position: relative;
+    min-height: 570px;
+    padding: 65px 7% 110px;
+    background: linear-gradient(120deg, #6424ed, #174bd5, #079af0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    overflow: hidden;
+    color: white;
+    box-sizing: border-box;
+}
+
+/* Background Decoration */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+    top: -170px;
+    left: -100px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 120%;
+    height: 95px;
+    bottom: -48px;
+    left: -10%;
+    background: #f7f7ff;
+    border-radius: 50% 50% 0 0;
+}
+
+/* Left Content */
+
+.hero-content {
+    width: 55%;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 12px 22px;
+    background: rgba(255,255,255,0.16);
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: clamp(35px, 4.5vw, 62px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 10px 0 20px;
+    color: white;
+}
+
+.hero-content h1 span {
+    color: #ffe45c;
+    font-style: italic;
+}
+
+.hero-content h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+.hero-line {
+    width: 80%;
+    height: 2px;
+    background: rgba(255,255,255,0.35);
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    color: #f0eaff;
+}
+
+/* Button */
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px 30px;
+    background: #4a12e8;
+    color: white;
+    text-decoration: none;
+    border: 2px solid rgba(255,255,255,0.5);
+    border-radius: 50px;
+    font-size: 19px;
+    font-weight: bold;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.hero-btn span {
+    background: white;
+    color: #4a12e8;
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.hero-btn:hover {
+    transform: translateY(-5px);
+    background: #ffcf33;
+    color: #25105f;
+}
+
+/* Right Illustration */
+
+.hero-art {
+    width: 43%;
+    min-height: 360px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.art-circle {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    background: rgba(255,255,255,0.13);
+    border-radius: 50%;
+}
+
+.study-table {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    height: 210px;
+    background: #e8c9b2;
+    border-radius: 12px;
+    margin-top: 145px;
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+.graduation-cap {
+    position: absolute;
+    top: -125px;
+    right: 45px;
+    font-size: 110px;
+    transform: rotate(-10deg);
+    filter: drop-shadow(3px 7px 5px rgba(0,0,0,0.3));
+}
+
+.books {
+    position: absolute;
+    width: 80%;
+    right: 0;
+    top: -5px;
+}
+
+.book {
+    height: 52px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 5px 7px rgba(0,0,0,0.2);
+}
+
+.book-one {
+    background: #173d77;
+}
+
+.book-two {
+    background: #6333a5;
+}
+
+.book-three {
+    background: #155b46;
+}
+
+.mug {
+    position: absolute;
+    left: 10px;
+    top: -5px;
+    width: 105px;
+    height: 145px;
+    background: white;
+    color: #333;
+    border-radius: 12px 12px 25px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.pencils {
+    position: absolute;
+    left: 20px;
+    top: -75px;
+    font-size: 35px;
+}
+
+.plant {
+    position: absolute;
+    top: -35px;
+    left: 15%;
+    font-size: 100px;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.2));
+}
+
+.paper-plane {
+    position: absolute;
+    right: 0;
+    top: 5px;
+    font-size: 55px;
+    transform: rotate(-25deg);
+}
+
+/* Slider Dots */
+
+.hero-dots {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 14px;
+    z-index: 3;
+}
+
+.hero-dots span {
+    width: 13px;
+    height: 13px;
+    border: 4px solid #ffffff;
+    background: transparent;
+    border-radius: 50%;
+}
+
+.hero-dots span:first-child {
+    background: #ffdf38;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 20px 100px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content h2 {
+        font-size: 18px;
+    }
+
+    .hero-line {
+        margin: 20px auto;
+    }
+
+    .hero-art {
+        width: 100%;
+        max-width: 450px;
+        min-height: 330px;
+    }
+
+    .study-table {
+        max-width: 360px;
+    }
+
+    .hero-dots {
+        bottom: 25px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .hero-content h1 {
+        font-size: 31px;
+    }
+
+    .hero-content h2 {
+        font-size: 16px;
+    }
+
+    .book {
+        font-size: 14px;
+    }
+
+    .mug {
+        width: 80px;
+        font-size: 17px;
+    }
+
+    .graduation-cap {
+        font-size: 85px;
+    }
+}
+
+/* =========================
+   4. PAGE BANNER
+========================= */
+
+.page-banner {
+    background: linear-gradient(135deg, #6246c7, #279be5);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.page-banner h1 {
+    font-size: 34px;
+}
+
+/* =========================
+   5. DASHBOARD CARDS
+========================= */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.stat-card {
+    padding: 25px 15px;
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card h3 {
+    font-size: 30px;
+}
+
+.stat-card h2 {
+    font-size: 27px;
+}
+
+.stat-card p {
+    font-size: 14px;
+}
+
+.purple {
+    background: #e9e1ff;
+    color: #6246c7;
+}
+
+.blue {
+    background: #dff1ff;
+    color: #1677b8;
+}
+
+.green {
+    background: #ddf6e8;
+    color: #16834d;
+}
+
+.orange {
+    background: #fff0d9;
+    color: #ad711c;
+}
+
+/* =========================
+   6. COMMON PANELS
+========================= */
+
+.panel {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    margin: 25px 0;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.panel h2 {
+    color: #6246c7;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   7. PROGRESS BAR
+========================= */
+
+.progress {
+    width: 100%;
+    height: 15px;
+    background: #e8e8ef;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #6246c7, #279be5);
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+/* =========================
+   8. TASK CHECKBOX
+========================= */
+
+.task {
+    display: block;
+    padding: 14px;
+    background: #f5f3ff;
+    margin: 10px 0;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.task input {
+    margin-right: 10px;
+    accent-color: #6246c7;
+}
+
+/* =========================
+   9. INPUTS & BUTTONS
+========================= */
+
+input[type="text"],
+input[type="date"] {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    max-width: 100%;
+}
+
+button {
+    background: #6246c7;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3d2a8d;
+}
+
+.input-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.input-row input[type="text"] {
+    flex: 1;
+}
+
+/* =========================
+   10. ASSIGNMENT LIST
+========================= */
+
+.assignment-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: #f5f3ff;
+    padding: 14px;
+    border-radius: 9px;
+    margin: 10px 0;
+}
+
+.assignment-item button {
+    background: #e34e58;
+    padding: 8px 12px;
+}
+
+.assignment-item .complete-btn {
+    background: #16834d;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* =========================
+   11. GENERAL CARDS
+========================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 28px 20px;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #00000008;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #6246c725;
+}
+
+.card h2,
+.card h3 {
+    color: #6246c7;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   12. TABLE
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #6246c7;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #eeeaff;
+}
+
+/* =========================
+   13. TIMER
+========================= */
+
+.timer-panel {
+    text-align: center;
+}
+
+#timer {
+    font-size: 65px;
+    font-weight: bold;
+    color: #6246c7;
+    margin: 20px;
+}
+
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#timerStatus {
+    margin-top: 20px;
+    color: #16834d;
+}
+
+/* =========================
+   14. COUNTDOWN
+========================= */
+
+.countdown-panel {
+    text-align: center;
+}
+
+#countdown {
+    color: #6246c7;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+/* =========================
+   15. ABOUT PAGE
+========================= */
+
+.about-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.about-card h2 {
+    color: #6246c7;
+    margin-bottom: 12px;
+}
+
+.about-card ul {
+    padding-left: 25px;
+}
+
+/* =========================
+   16. MOTIVATION
+========================= */
+
+.motivation-box {
+    background: linear-gradient(135deg, #6246c7, #279be5);
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+
+.motivation-box h2 {
+    margin-bottom: 15px;
+}
+
+.motivation-box p {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.motivation-box button {
+    background: white;
+    color: #6246c7;
+}
+
+/* =========================
+   17. ROADMAP
+========================= */
+
+.roadmap {
+    border-left: 4px solid #6246c7;
+    margin: 30px 20px;
+    padding-left: 25px;
+}
+
+.roadmap-item {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px #00000008;
+}
+
+.roadmap-item h3 {
+    color: #6246c7;
+}
+
+/* =========================
+   18. QUOTE
+========================= */
+
+.quote {
+    background: #eeeaff;
+    color: #6246c7;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 30px 0;
+}
+
+/* =========================
+   19. FOOTER
+========================= */
+
+footer {
+    background: #25213c;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+/* =========================
+   20. MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .dashboard,
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .page-banner h1 {
+        font-size: 26px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    #timer {
+        font-size: 48px;
+    }
+
+    th, td {
+        padding: 9px 5px;
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Routine - Smart Student Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🎓 Smart Student Life</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="tips.html">Study Tips</a>
+        <a href="routine.html">Routine</a>
+        <a href="exam.html">Exam</a>
+        <a href="motivation.html">Motivation</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>My Productivity Planner</h1>
+    <p>Plan Your Day, Achieve Your Goals</p>
+</section>
+
+<main class="container">
+
+    <h2 class="section-title">Daily Study Routine</h2>
+
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Activity</th>
+        </tr>
+        <tr>
+            <td>6:00 AM</td>
+            <td>Wake Up & Exercise</td>
+        </tr>
+        <tr>
+            <td>7:00 AM</td>
+            <td>Morning Study</td>
+        </tr>
+        <tr>
+            <td>12Am-6pm</td>
+            <td>College / Classes</td>
+        </tr>
+        
+        <tr>
+            <td>8:00 PM</td>
+            <td>Homework & Revision</td>
+        </tr>
+        <tr>
+            <td>10:00 PM</td>
+            <td>Family Time & Dinner</td>
+        </tr>
+        <tr>
+            <td>11:00 PM</td>
+            <td>Sleep</td>
+        </tr>
+    </table>
+
+    <section class="panel">
+        <h2>📅 Weekly Study Planner</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Saturday</h3>
+                <p>Python</p>
+                <p>English</p>
+            </div>
+
+            <div class="card">
+                <h3>Sunday</h3>
+                <p>Computer Science</p>
+                <p>Revision</p>
+            </div>
+
+            <div class="card">
+                <h3>Monday</h3>
+                <p>Web design</p>
+                <p>java</p>
+            </div>
+
+            <div class="card">
+                <h3>Tuesday</h3>
+                <p>html&css</p>
+                <p>Computer Practice</p>
+            </div>
+
+            <div class="card">
+                <h3>Wednesday</h3>
+                <p>Science</p>
+                <p>Revision</p>
+            </div>
+
+            <div class="card">
+                <h3>Thursday</h3>
+                <p>Weekly Test</p>
+                <p>Practice</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>✨ My Daily Planner</h2>
+        <p>Write your personal tasks:</p>
+
+        <div class="input-row">
+            <input type="text" id="routineInput"
+                   placeholder="Enter your task">
+            <button onclick="addRoutine()">Add</button>
+        </div>
+
+        <div id="routineList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Smart Student Life</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Life - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🎓 Smart Student Life</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="tips.html">Study Tips</a>
+        <a href="routine.html">Routine</a>
+        <a href="exam.html">Exam</a>
+        <a href="motivation.html">Motivation</a>
+    </nav>
+</header>
+
+
+    
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            ⭐ Learn &nbsp; • &nbsp; Plan &nbsp; • &nbsp; Achieve
+        </div>
+
+        <h1>
+            Welcome to Your
+            <span>Smart</span> Student Life!
+        </h1>
+
+        <h2>Study Smart. Stay Focused. Achieve More.</h2>
+
+        <div class="hero-line"></div>
+
+        <p>Your Personal Academic Productivity Platform</p>
+
+        <a href="tips.html" class="hero-btn">
+            Start Learning <span>➜</span>
+        </a>
+
+    </div>
+
+    <div class="hero-art">
+
+        <div class="art-circle"></div>
+
+        <div class="plant">
+            🌿
+        </div>
+
+        <div class="study-table">
+
+            <div class="graduation-cap">🎓</div>
+
+            <div class="books">
+                <div class="book book-one">Study Tips</div>
+                <div class="book book-two">Time Management</div>
+                <div class="book book-three">Success Mindset</div>
+            </div>
+
+            <div class="mug">☕<br>Dream Big</div>
+
+            <div class="pencils">✏️ 🖊️</div>
+
+        </div>
+
+        <div class="paper-plane">✈</div>
+
+    </div>
+
+    <div class="hero-dots">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</section>
+
+
+
+<main class="container">
+
+    <h2 class="section-title">My Academic Dashboard</h2>
+
+    <div class="dashboard">
+
+        <div class="stat-card purple">
+            <h3>📚</h3>
+            <h2 id="goalCount">0/4</h2>
+            <p>Completed Goals</p>
+        </div>
+
+        <div class="stat-card blue">
+            <h3>📝</h3>
+            <h2 id="assignmentCount">0</h2>
+            <p>Pending Assignments</p>
+        </div>
+
+        <div class="stat-card green">
+            <h3>🎯</h3>
+            <h2 id="progressNumber">0%</h2>
+            <p>Study Progress</p>
+        </div>
+
+        <div class="stat-card orange">
+            <h3>⏰</h3>
+            <h2>25 Min</h2>
+            <p>Focus Session</p>
+        </div>
+
+    </div>
+
+    <section class="panel">
+        <h2>📊 My Study Progress</h2>
+
+        <div class="progress">
+            <div id="progressFill"></div>
+        </div>
+
+        <h3 id="progressText">0% Completed</h3>
+    </section>
+
+    <section class="panel">
+        <h2>✅ Today's Study Goals</h2>
+
+        <label class="task">
+            <input type="checkbox" class="studyTask">
+            Complete Python Syllabus
+        </label>
+
+        <label class="task">
+            <input type="checkbox" class="studyTask">
+            Practice HTML & CSS
+        </label>
+
+        <label class="task">
+            <input type="checkbox" class="studyTask">
+           Practice Web design
+        </label>
+
+        <label class="task">
+            <input type="checkbox" class="studyTask">
+            Read Computer Science
+        </label>
+    </section>
+
+    <section class="panel">
+        <h2>📝 Assignment Manager</h2>
+
+        <div class="input-row">
+            <input type="text" id="assignmentInput"
+                   placeholder="Enter assignment name">
+
+            <input type="date" id="assignmentDate">
+
+            <button onclick="addAssignment()">Add Task</button>
+        </div>
+
+        <div id="assignmentList"></div>
+    </section>
+
+    <section class="quote">
+        <h2>Today's Reminder</h2>
+        <p>Small steps every day create big success!</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Smart Student Life | Created By Tuli</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
